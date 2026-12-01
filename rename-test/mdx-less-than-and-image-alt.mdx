@@ -1,0 +1,33 @@
+---
+title: MDX less-than and image alt
+---
+
+Regression page for DAI-472 (PR 67). Each section below holds text the docs site's preprocessor used to break.
+
+<Image src="https://blob-cdn.documentation.ai/org-60cc7af6-c829-4a90-87cd-925ffdb48aa0/doc-2ee19469-6c3e-4e46-a482-af28f0368d84/1790059755741-2tq6zsvz2rk-IOJ4EmUZHsyCvWSN91BL.png?fm=auto&auto=compress%2Cformat" alt="Settings > API Keys" />
+
+## Operators
+
+<table><thead><tr><th>Operator</th><th>Type</th></tr></thead><tbody><tr><td>&#x3C;</td><td>Number</td></tr><tr><td>&#x3C;=</td><td>Number</td></tr><tr><td>version &#x3C;</td><td>Version</td></tr></tbody></table>
+
+## Versions
+
+<table><thead><tr><th>SDK version</th><th>Tools version</th></tr></thead><tbody><tr><td>11.13.0 &#x3C;= version &#x3C; 11.21.0</td><td>1.0.1</td></tr></tbody></table>
+
+## Types
+
+<table><thead><tr><th>Column</th><th>Type</th></tr></thead><tbody><tr><td>identifiers</td><td>Map&#x3C;String, String></td></tr></tbody></table>
+
+## Left as written
+
+A less-than sign in prose stays as it is: a < b.
+
+```js
+if (a <= b) send(new Map<String, String>());
+```
+
+Inline code stays as it is: `a <= b`.
+
+<Callout kind="info">
+Components on the page still render.
+</Callout>

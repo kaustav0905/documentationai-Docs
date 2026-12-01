@@ -50,6 +50,10 @@
                 "path": "rename-test/linking-page"
               },
               {
+                "title": "MDX less-than and image alt",
+                "path": "rename-test/mdx-less-than-and-image-alt"
+              },
+              {
                 "title": "Space test page",
                 "path": "rename-test/strana s medzerou"
               },
