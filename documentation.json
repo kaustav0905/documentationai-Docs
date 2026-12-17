@@ -165,10 +165,6 @@
               {
                 "title": "Create Your First Page",
                 "path": "help-center/guides/setup-project"
-              },
-              {
-                "title": "Lantern warranty claims",
-                "path": "help-center/guides/lantern-warranty-claims"
               }
             ]
           }
@@ -218,5 +214,13 @@
   },
   "ai": {
     "ai-assistant:placeholder": "Ask the Starter Kit docs"
+  },
+  "hidden": {
+    "pages": [
+      {
+        "title": "Lantern warranty claims",
+        "path": "help-center/guides/lantern-warranty-claims"
+      }
+    ]
   }
 }
