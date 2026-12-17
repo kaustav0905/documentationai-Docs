@@ -96,6 +96,10 @@
                 "title": "Tabs",
                 "path": "components/tabs",
                 "icon": "columns"
+              },
+              {
+                "title": "Prompts",
+                "path": "components/prompts"
               }
             ]
           }
