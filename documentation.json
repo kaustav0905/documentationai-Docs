@@ -208,5 +208,11 @@
       "source": "/rename-test/s%20medzerou%20stara",
       "destination": "/rename-test/editor-target"
     }
-  ]
+  ],
+  "search": {
+    "placeholder": "Search the Starter Kit docs..."
+  },
+  "ai": {
+    "ai-assistant:placeholder": "Ask the Starter Kit docs"
+  }
 }
