@@ -210,7 +210,8 @@
     }
   ],
   "search": {
-    "placeholder": "Search the Starter Kit docs..."
+    "placeholder": "Search the Starter Kit docs...",
+    "hidden-pages:searchable": true
   },
   "ai": {
     "ai-assistant:placeholder": "Ask the Starter Kit docs"
