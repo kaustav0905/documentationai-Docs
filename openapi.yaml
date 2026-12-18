@@ -113,6 +113,7 @@ paths:
     post:
       summary: Create document
       operationId: createDocuments
+      x-excluded: true
       responses:
         201:
           description: Null response
@@ -126,6 +127,7 @@ paths:
     get:
       summary: Get document info
       operationId: showDocumentById
+      x-hidden: true
       parameters:
         - name: docId
           in: path
